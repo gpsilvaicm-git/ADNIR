@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Arquivos gerados
+*.exe
+*.csv
+*.txt
+!requirements.txt
+!LEIA-ME.txt
+!COMO_CRIAR_INSTALADOR.md
+!README.md
+
+# IDs e VSCode
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PDFs de exemplo
+*.pdf
+
+# Logs
+*.log
